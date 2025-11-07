@@ -1,4 +1,4 @@
-package com.informatika.kalkulatorfamella;
+package com.informatika.kalkulatoralvina;
 
 import android.content.Context;
 
